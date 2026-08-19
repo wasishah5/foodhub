@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  background-color: #FFF8F0;
+  color: #241C15;
+}
+
+.input {
+  width: 100%;
+  padding: 0.625rem 0.875rem;
+  border-radius: 0.75rem;
+  border: 1px solid #E7DFD3;
+  background-color: #FFFFFF;
+  font-size: 0.875rem;
+  color: #241C15;
+}
+.input:focus {
+  outline: none;
+  border-color: #E8542A;
+  box-shadow: 0 0 0 3px rgba(232, 84, 42, 0.15);
+}
+
+.tag-stamp {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  letter-spacing: 0.06em;
+}
+
+/* perforated / receipt edge, used on cart + checkout + confirmation */
+.receipt-edge::before {
+  content: '';
+  display: block;
+  height: 10px;
+  background-image: radial-gradient(circle at 8px 0, transparent 7px, #FFF8F0 7px);
+  background-size: 16px 10px;
+  background-repeat: repeat-x;
+}
+
